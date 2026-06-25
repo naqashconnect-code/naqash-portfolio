@@ -1,0 +1,70 @@
+{
+  "title": "Clients & Projects",
+  "subtitle": "Brands and businesses I've worked with directly or assisted on.",
+  "items": [
+    {
+      "id": "proj-1",
+      "title": "B2B Elevator Services \u2014 Meta Ads Lead Generation",
+      "client": "B2B Elevator Services Company",
+      "description": "Meta Ads call campaign generating 65 inbound calls at Rs 276 per call. 4 proposals generated, 2 site visits booked. Direct pipeline contribution.",
+      "tags": [
+        "Meta Ads",
+        "B2B",
+        "Lead Generation",
+        "Call Campaigns"
+      ],
+      "link": "./case-studies/b2b-elevator-meta-ads.html"
+    },
+    {
+      "id": "proj-2",
+      "title": "Dental Clinic \u2014 Organic Instagram Growth",
+      "client": "Healthcare / Dental Clinic",
+      "description": "Built Instagram presence from scratch. 16.9K views increase, 2.6K reach increase, 222 content interactions. Established brand credibility before paid campaigns.",
+      "tags": [
+        "Organic Growth",
+        "Instagram",
+        "Healthcare",
+        "Brand Building"
+      ],
+      "link": "./case-studies/organic-instagram-growth.html"
+    },
+    {
+      "id": "proj-3",
+      "title": "Luxury Hotel \u2014 Social Media Management",
+      "client": "Hospitality / Luxury Hotel",
+      "description": "Managed organic social presence across Instagram, Facebook, and TikTok. 22.2K Instagram views, 150.5K Facebook views, 1.1K TikTok views increase.",
+      "tags": [
+        "Social Media Management",
+        "Hospitality",
+        "Multi-Channel"
+      ],
+      "link": null
+    },
+    {
+      "id": "proj-4",
+      "title": "Luxury Sport Fragrance \u2014 TikTok & Brand Activation",
+      "client": "Lifestyle / Luxury Fragrance Brand",
+      "description": "Managed TikTok presence for luxury sport fragrance brand. 901 likes, 37 followers, brand activation at public marathon event with on-site content capture.",
+      "tags": [
+        "TikTok",
+        "Brand Activation",
+        "Lifestyle",
+        "Event Marketing"
+      ],
+      "link": null
+    },
+    {
+      "id": "proj-5",
+      "title": "Cricket Interest Page \u2014 Viral Content Strategy",
+      "client": "Sports / Cricket Interest Page",
+      "description": "Managed cricket content page for 4 months. Single post achieved 515,552 views and 20,768 interactions. Demonstrated organic distribution mastery.",
+      "tags": [
+        "Viral Content",
+        "Organic Reach",
+        "Sports",
+        "Video Strategy"
+      ],
+      "link": "./case-studies/viral-cricket-content.html"
+    }
+  ]
+}

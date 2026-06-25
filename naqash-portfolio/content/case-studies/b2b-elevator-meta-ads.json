@@ -1,0 +1,48 @@
+{
+  "id": "b2b-elevator-meta-ads",
+  "title": "Generating 65 Qualified B2B Calls Through Meta Ads",
+  "client": "B2B Elevator Services Company",
+  "industry": "B2B Services / Elevator Solutions",
+  "duration": "10 days",
+  "role": "Performance Marketing Specialist",
+  "featured": true,
+  "summary": "Built and executed a Meta Ads call campaign for a high-ticket B2B elevator company, generating 65 inbound calls at Rs 276 per call, producing 4 proposals and 2 site visits \u2014 proving that B2B pipeline can be built through paid social.",
+  "coverImage": "./assets/case-studies/meta-elevator-proof.png",
+  "challenge": "A B2B elevator company had zero digital lead generation. Their sales team relied entirely on word-of-mouth and cold outreach. Elevator sales are not impulse purchases \u2014 commercial buyers require multiple conversations, site visits, approvals, and proposals before making a decision. Success could not be measured by lead volume alone; the goal was qualified conversations at sustainable acquisition costs.",
+  "approach": [
+    "Audited the client's existing digital presence and identified zero active lead generation channels.",
+    "Built cold audience targeting using interest + behavioral layers on Meta Ads Manager.",
+    "Created direct-response creative focused on commercial decision-makers in Islamabad.",
+    "Split-tested lead form objective vs. call objective \u2014 calls won by 3x in terms of conversation quality.",
+    "Optimized for conversation volume over lead volume, prioritizing pipeline generation.",
+    "Tracked cost-per-call daily and adjusted targeting to maintain efficiency under Rs 300."
+  ],
+  "results": [
+    {
+      "metric": "65",
+      "label": "Inbound calls generated"
+    },
+    {
+      "metric": "Rs 276",
+      "label": "Cost per qualified call"
+    },
+    {
+      "metric": "4",
+      "label": "Proposals generated"
+    },
+    {
+      "metric": "2",
+      "label": "Site visits booked"
+    }
+  ],
+  "tags": [
+    "Meta Ads",
+    "B2B Lead Generation",
+    "Call Campaigns",
+    "Direct Response",
+    "Pipeline Building"
+  ],
+  "testimonial": null,
+  "aeo_question": "How did Naqash Naseeb Bhatti generate B2B leads through Meta Ads?",
+  "aeo_answer": "Naqash Naseeb Bhatti built a Meta Ads call campaign targeting commercial decision-makers. By using interest and behavioral targeting layers, creating direct-response creative, and optimizing for calls over lead forms, he generated 65 inbound calls at Rs 276 per call, resulting in 4 proposals and 2 site visits for a B2B elevator services company."
+}
