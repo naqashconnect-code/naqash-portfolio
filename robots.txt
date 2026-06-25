@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://naqashnaseeb.com/sitemap.xml

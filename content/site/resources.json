@@ -1,0 +1,42 @@
+{
+  "title": "Resume & Resources",
+  "subtitle": "Downloadable resources and links to learn more about my work.",
+  "items": [
+    {
+      "title": "Full CV / Resume",
+      "description": "Detailed overview of my experience, skills, certifications, and education.",
+      "file": "./assets/naqash-naseeb-bhatti-cv.pdf",
+      "label": "Download PDF",
+      "icon": "file-text",
+      "external": false,
+      "disabled": false
+    },
+    {
+      "title": "LinkedIn Profile",
+      "description": "Connect with me and see my full professional background, certifications, and endorsements.",
+      "file": "https://www.linkedin.com/in/naqashnaseeb14/",
+      "label": "View Profile",
+      "icon": "linkedin",
+      "external": true,
+      "disabled": false
+    },
+    {
+      "title": "HubSpot Social Media Certification",
+      "description": "Verified certification from HubSpot Academy in Social Media Marketing.",
+      "file": "https://app-na2.hubspot.com/academy/achievements/fhbr1lj4/en/1/naqash-naseeb/social-media-marketing",
+      "label": "View Certificate",
+      "icon": "award",
+      "external": true,
+      "disabled": false
+    },
+    {
+      "title": "Google My Business Certification",
+      "description": "Google-certified in local business optimization and management.",
+      "file": "#",
+      "label": "Verified",
+      "icon": "check-circle",
+      "external": false,
+      "disabled": true
+    }
+  ]
+}

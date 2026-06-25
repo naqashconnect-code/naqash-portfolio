@@ -1,0 +1,47 @@
+{
+  "id": "multi-brand-management",
+  "title": "Managing 6 Brand Accounts Simultaneously with 100% Deadline Compliance",
+  "client": "Digital Marketing Agency",
+  "industry": "Multi-Industry (B2B, Healthcare, Real Estate, F&B, Education)",
+  "duration": "6 months",
+  "role": "Social Media Associate",
+  "featured": false,
+  "summary": "Maintained content systems for six brand accounts simultaneously across healthcare, real estate, food & beverage, and education \u2014 managing strategy, scheduling, and delivery without missing a single posting deadline.",
+  "coverImage": "./assets/case-studies/tiktok-proof-5.jpg",
+  "challenge": "Managing six distinct brand voices, content calendars, and posting schedules across different industries required exceptional organizational skills. Each brand had unique audience expectations, visual standards, and performance goals.",
+  "approach": [
+    "Created separate content calendars for each brand with distinct pillars and posting frequencies.",
+    "Used Google Sheets and Meta Business Suite to centralize scheduling and tracking.",
+    "Developed reusable Canva templates for each brand to maintain visual consistency.",
+    "Conducted weekly performance reviews for each account to optimize content strategy.",
+    "Built a buffer system to ensure content was ready 3 days before scheduled publish dates.",
+    "Coordinated with clients for approvals while maintaining momentum on other accounts."
+  ],
+  "results": [
+    {
+      "metric": "6",
+      "label": "Brands managed simultaneously"
+    },
+    {
+      "metric": "100%",
+      "label": "Deadline compliance rate"
+    },
+    {
+      "metric": "4",
+      "label": "Industries covered"
+    },
+    {
+      "metric": "3",
+      "label": "Channels managed (Meta, IG, TikTok)"
+    }
+  ],
+  "tags": [
+    "Multi-Account Management",
+    "Content Operations",
+    "Scheduling",
+    "Client Management"
+  ],
+  "testimonial": null,
+  "aeo_question": "Can Naqash Naseeb Bhatti manage multiple social media accounts?",
+  "aeo_answer": "Yes, Naqash has managed 6 brand accounts simultaneously across healthcare, real estate, food & beverage, and education \u2014 handling strategy, content calendars, scheduling, and delivery with a 100% deadline compliance rate across all accounts."
+}
